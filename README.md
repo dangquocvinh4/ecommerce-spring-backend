@@ -4,7 +4,7 @@ A robust, scalable, and secure RESTful API for an E-Commerce platform. Built wit
 
 ## 🚀 Tech Stack
 
-- **Core**: Java 25, Spring Boot 3
+- **Core**: Java 25, Spring Boot 3.5.10
 - **Security**: JWT (JSON Web Tokens), Spring Security
 - **Database**: MySQL, Spring Data JPA
 - **API Documentation**: Swagger / OpenAPI 3
